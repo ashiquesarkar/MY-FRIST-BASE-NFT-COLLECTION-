@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mint Airdrop Pass | Base</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="main-container">
+    <div class="card">
+      
+      <div class="badge">LIVE NOW</div>
+      
+      <h1>Mint NFT for Airdrop</h1>
+      <p class="subtitle">Claim your exclusive verified badge to qualify for future ecosystem rewards.</p>
+      
+      <div class="image-wrapper">
+        <img src="https://w3s.link/ipfs/bafybeihrghir72umryevgfroknqljfzrmjil4u5fixak32tma7i4icygpe" alt="NFT Preview" />
+      </div>
+      
+      <div class="stats">
+        <div class="stat-item">
+          <span class="label">Price</span>
+          <span class="value">Free</span>
+        </div>
+        <div class="stat-item">
+          <span class="label">Network</span>
+          <span class="value">Base</span>
+        </div>
+        <div class="stat-item">
+          <span class="label">Minted</span>
+          <span id="supplyStatus" class="value">Loading...</span>
+        </div>
+      </div>
+      
+      <div class="action-area">
+        <p id="status">Ready to mint</p>
+        
+        <button id="connectWallet" class="btn-primary">
+          Connect Wallet
+        </button>
+        
+        <button id="mintNFT" class="btn-primary" disabled style="display:none;">
+          Mint Airdrop Pass
+        </button>
+
+        <button id="disconnectWallet" class="btn-secondary" style="display: none;">
+          Disconnect
+        </button>
+      </div>
+
+      <hr class="divider">
+
+      <div class="marketplace-section">
+        <p>Trade Verified Collections</p>
+        <div class="market-buttons">
+          
+          <a href="https://web3.okx.com/nft/collection/base/my-new-nft-13" target="_blank" class="market-btn okx">
+            <img id="okxLogo" src="" alt="OKX" class="market-icon" style="display:none;"> 
+            <span>OKX NFT</span>
+          </a>
+
+          <a href="https://opensea.io/collection/fordropnft" target="_blank" class="market-btn opensea">
+            <img src="https://opensea.io/static/images/logos/opensea-logo.svg" alt="OpenSea" class="market-icon">
+            <span>OpenSea</span>
+          </a>
+          
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/5.7.2/ethers.umd.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
